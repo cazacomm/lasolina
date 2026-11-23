@@ -6,12 +6,21 @@
     <atom:link href="https://www.lasolinapizza.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Conseils, coulisses et bons plans autour de la pizza artisanale en distributeur à Tarbes et dans les Hautes-Pyrénées.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 16 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0200</lastBuildDate>
     <image>
       <url>https://www.lasolinapizza.fr/images/logo-dark.jpeg</url>
       <title>Le blog La Solina</title>
       <link>https://www.lasolinapizza.fr/blog/</link>
     </image>
+
+    <item>
+      <title>Garantir la sécurité alimentaire dans nos distributeurs</title>
+      <link>https://www.lasolinapizza.fr/blog/comment-distributeurs-pizzas-s-adaptent-normes-sanitaires/</link>
+      <guid isPermaLink="true">https://www.lasolinapizza.fr/blog/comment-distributeurs-pizzas-s-adaptent-normes-sanitaires/</guid>
+      <pubDate>Mon, 23 Nov 2026 09:00:00 +0200</pubDate>
+      <category>Blog</category>
+      <description>À Tarbes, savourer une pizza artisanale de qualité à toute heure est devenu une réalité grâce à nos distributeurs automatiques. Cependant, au cœur de cette offre pratique se trouve une préoccupation cruciale : la sécurité alimentaire. Comment nos distributeurs s'adaptent-ils pour garantir fraîcheur et hygiène ? Plongeons dans les mesures sanitaires essentielles que nous avons mises en place pour assurer la satisfaction et la sécurité de nos clients dans le bassin tarbais.</description>
+    </item>
 
     <item>
       <title>Savourez nos pizzas artisanales à Ibos</title>
