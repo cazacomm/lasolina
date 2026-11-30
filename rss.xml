@@ -6,12 +6,21 @@
     <atom:link href="https://www.lasolinapizza.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Conseils, coulisses et bons plans autour de la pizza artisanale en distributeur à Tarbes et dans les Hautes-Pyrénées.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0200</lastBuildDate>
     <image>
       <url>https://www.lasolinapizza.fr/images/logo-dark.jpeg</url>
       <title>Le blog La Solina</title>
       <link>https://www.lasolinapizza.fr/blog/</link>
     </image>
+
+    <item>
+      <title>Nouvelles saveurs de pizzas à Tarbes</title>
+      <link>https://www.lasolinapizza.fr/blog/nouveautes-carte-pizzas-artisanales-tarbes/</link>
+      <guid isPermaLink="true">https://www.lasolinapizza.fr/blog/nouveautes-carte-pizzas-artisanales-tarbes/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0200</pubDate>
+      <category>Blog</category>
+      <description>Les amateurs de pizza de Tarbes et du bassin tarbais seront ravis de découvrir les nouvelles saveurs disponibles dans nos distributeurs automatiques. Toujours prêtes à satisfaire votre appétit à tout moment, nos pizzas artisanales sont préparées à la main chaque matin avec une pâte maison et des produits frais. Découvrez ce que nos distributeurs, accessibles 24h/24, vous réservent de nouveau.</description>
+    </item>
 
     <item>
       <title>Garantir la sécurité alimentaire dans nos distributeurs</title>
