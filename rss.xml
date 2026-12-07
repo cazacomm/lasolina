@@ -6,12 +6,21 @@
     <atom:link href="https://www.lasolinapizza.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Conseils, coulisses et bons plans autour de la pizza artisanale en distributeur à Tarbes et dans les Hautes-Pyrénées.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0200</lastBuildDate>
     <image>
       <url>https://www.lasolinapizza.fr/images/logo-dark.jpeg</url>
       <title>Le blog La Solina</title>
       <link>https://www.lasolinapizza.fr/blog/</link>
     </image>
+
+    <item>
+      <title>Optez pour la qualité artisanale</title>
+      <link>https://www.lasolinapizza.fr/blog/pourquoi-choisir-pizza-artisanale-plutot-qu-pizza/</link>
+      <guid isPermaLink="true">https://www.lasolinapizza.fr/blog/pourquoi-choisir-pizza-artisanale-plutot-qu-pizza/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0200</pubDate>
+      <category>Blog</category>
+      <description>Dans le bassin tarbais, les amateurs de pizzas ont désormais le choix entre des pizzas artisanales de qualité supérieure et les pizzas surgelées de supermarché. Nos distributeurs automatiques, accessibles 24h/24 à Tarbes et dans les environs, offrent une alternative gourmande et pratique pour satisfaire vos envies à toute heure. Découvrez pourquoi privilégier la qualité artisanale de nos pizzas, préparées avec soin chaque matin.</description>
+    </item>
 
     <item>
       <title>Nouvelles saveurs de pizzas à Tarbes</title>
