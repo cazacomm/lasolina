@@ -6,12 +6,21 @@
     <atom:link href="https://www.lasolinapizza.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Conseils, coulisses et bons plans autour de la pizza artisanale en distributeur à Tarbes et dans les Hautes-Pyrénées.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0200</lastBuildDate>
     <image>
       <url>https://www.lasolinapizza.fr/images/logo-dark.jpeg</url>
       <title>Le blog La Solina</title>
       <link>https://www.lasolinapizza.fr/blog/</link>
     </image>
+
+    <item>
+      <title>L'impact économique des distributeurs de pizzas</title>
+      <link>https://www.lasolinapizza.fr/blog/comment-distributeurs-pizzas-contribuent-economie-locale/</link>
+      <guid isPermaLink="true">https://www.lasolinapizza.fr/blog/comment-distributeurs-pizzas-contribuent-economie-locale/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0200</pubDate>
+      <category>Blog</category>
+      <description>Les distributeurs de pizzas de La Solina ne sont pas seulement pratiques pour les amateurs de pizza artisanale à Tarbes et dans les Hautes-Pyrénées, ils jouent également un rôle significatif dans l'économie locale. En offrant un accès 24h/24 à des pizzas préparées à la main avec une pâte maison et des produits frais, ces distributeurs automatiques contribuent à dynamiser le tissu économique et social du bassin tarbais.</description>
+    </item>
 
     <item>
       <title>Optez pour la qualité artisanale</title>
